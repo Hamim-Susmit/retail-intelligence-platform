@@ -16,14 +16,14 @@ Synthetic fixtures only; no real-world model accuracy or business impact establi
 
 GitHub Actions passed on `8b785512221142a49ce687347f13f5171627215d` with one job per workflow.
 
-- [test](https://github.com/Hamim-Susmit/end-to-end-customer-analytics-online-retail-ii/actions/runs/49959597261/job/153991301937) passed
-- [advanced](https://github.com/Hamim-Susmit/end-to-end-customer-analytics-online-retail-ii/actions/runs/49959597284/job/153991301911) passed
+- [test](https://github.com/Hamim-Susmit/retail-intelligence-platform/actions/runs/49959597261/job/153991301937) passed
+- [advanced](https://github.com/Hamim-Susmit/retail-intelligence-platform/actions/runs/49959597284/job/153991301911) passed
 
 These checks cover the selected tests and fixtures only. Full production runs remain unverified.
 
 ## Real-data replay
 
-[Verified GitHub Actions run](https://github.com/Hamim-Susmit/end-to-end-customer-analytics-online-retail-ii/actions/runs/49984541831) · [Metrics](docs/metrics.json) · [Environment](docs/versions.txt) · [Architecture, walkthrough and troubleshooting](docs/replay.md)
+[Verified GitHub Actions run](https://github.com/Hamim-Susmit/retail-intelligence-platform/actions/runs/49984541831) · [Metrics](docs/metrics.json) · [Environment](docs/versions.txt) · [Architecture, walkthrough and troubleshooting](docs/replay.md)
 
 The replay read 1,067,371 lines across two UCI worksheets. The June training cohort had 4,933 customers. Of 5,249 September customers, 57.31% made no purchase in the following 90 days.
 
