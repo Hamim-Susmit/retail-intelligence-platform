@@ -25,7 +25,7 @@ See [consolidation record](docs/platform-consolidation.md) for provenance.
 
 ## Historical verified UK real-data replay
 
-[Verified GitHub Actions run](https://github.com/Hamim-Susmit/end-to-end-customer-analytics-online-retail-ii/actions/runs/49984541831) · [Metrics](docs/metrics.json) · [Environment](docs/versions.txt) · [Architecture, walkthrough and troubleshooting](docs/replay.md)
+[Verified GitHub Actions run](https://github.com/Hamim-Susmit/retail-intelligence-platform/actions/runs/49984541831) · [Metrics](docs/metrics.json) · [Environment](docs/versions.txt) · [Architecture, walkthrough and troubleshooting](docs/replay.md)
 
 The replay read 1,067,371 lines across two UCI worksheets. The June training cohort had 4,933 customers. Of 5,249 September customers, 57.31% made no purchase in the following 90 days.
 
